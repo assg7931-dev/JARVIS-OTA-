@@ -6,11 +6,11 @@
   "gracePeriod": {
     "versionCode": 24,
     "versionName": "v24",
-    "graceExpiryUtc": "2026-12-02T10:26:17Z",
+    "graceExpiryUtc": "2026-12-02T10:26:32Z",
     "warningMessage": "Aapka previous version band hone wala hai. Kripya time rehte naya version install karein."
   },
-  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/2.5.0/app-release.apk",
-  "sha256": "73c49668e1a402d56da19bf7d3935536137262c5f1a7d464657308350affe340",
+  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/v2.5.0/app-release.apk",
+  "sha256": "44b64b936281549b7f3dd5a1a3e2e56249e50e15046f416e7de034fc79175b18",
   "releaseNotes": "# JARVIS v2.5.0 Release Notes\n\n### What's New in v2.5.0 (Build 25):\n- **Appearance & 3D Clay UI Engine**: Separated dedicated Appearance controls (`AppearanceActivity`) and Personal preferences (`PersonalActivity`), upgraded **Clay Navy** and **Clay Day** pure AMOLED themes, and refined all 10 themes with unified **Clay / Glass / Soft / Flat** surface styles, corners, and custom fonts (`SurfaceDrawable`).\n- **Full Theme Sync & Live Search**: Synced global headers, circular domes, Menu Bar drawer, Settings, Bottom Sheets, Chat bubbles/controls, and global Dialogs (`JarvisDialogHelper`) to every active theme & surface style; added live search in Menu Bar & Settings (`DrawerSearchHelper`).\n- **Theme-Synced Neural Core HUD Orb**: Upgraded the HUD Orb (`hud_red_orb.html`) so orb gradients, rings, and highlights adapt seamlessly to every theme palette.\n- **Voice, Scanner & Core Upgrades**: Added `DynamicVoiceTtsController` mood-based voice/gain control, `FastQrScanner` for self-contained PC pairing QR decoding, `QuranEngine` updates with unit tests, accessibility automation refinements, and removed duplicate legacy layouts/assets.",
   "mandatory": true
 }
