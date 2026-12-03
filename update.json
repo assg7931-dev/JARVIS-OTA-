@@ -6,11 +6,11 @@
   "gracePeriod": {
     "versionCode": 25,
     "versionName": "v25",
-    "graceExpiryUtc": "2026-12-03T14:28:39Z",
+    "graceExpiryUtc": "2026-12-03T14:29:59Z",
     "warningMessage": "Aapka previous version band hone wala hai. Kripya time rehte naya version install karein."
   },
-  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/2.5.1/app-release.apk",
-  "sha256": "35d231397e4c80dfeb71038269a11a0b7984747e20d43a3ab5c6cba78e30b172",
+  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/v2.5.1/app-release.apk",
+  "sha256": "5acf0fe9d0f50fa192c0ccfc6b8af5280b038d8a7eb8231723f9330d4789b362",
   "releaseNotes": "# JARVIS v2.5.1 Release Notes\n\n### What's New in v2.5.1 (Build 26):\n- **Permanent Release Sub-Agent Crash Fix**: Replaced `Gson`/`TypeToken` reflection in `JarvisSubAgentManager.getProviders()` and `saveProviders()` with reflection-free `JsonParser`/`JsonObject` parsing and serialization (`SubAgentKey.parseProvidersJson`), automatically healing legacy obfuscated or `null`-field provider entries from older releases so **Sub-agents** never crashes on Release builds.\n- **GitHub Release Build Parity & CI Diagnostics**: Verified `isMinifyEnabled = false` / `isShrinkResources = false` parity in `app/build.gradle.kts`, added `POST_NOTIFICATIONS` permission and `PendingIntent` flag guards in `AfreenProactiveEngine`, and enabled `--stacktrace` in `.github/workflows/android-release.yml`.\n- **Afreen Two-Way Human GF Mode & Proactive Initiation**: Added natural proactive check-ins, live-silence and chat-idle follow-ups, direct notification replies (`AfreenProactiveEngine`, `AfreenProactivePolicy`, `AfreenProactiveScheduler`, `AfreenProactiveReceiver`), `MoodManager` response improvements, and `3.8 -> 3.7 -> ... -> flash-latest` fallback model alignment.\n- **Zero-Lag Listening / Speaking State Sync**: Fixed post-speech switching back to listening without delay across `ConversationStatePolicy`, `AudioPlayer`, `JarvisConversationService`, `HomeFragment`, `WhiteboardActivity`, `orb.html`, and `hud_red_orb.html`.\n- **Interactive Whiteboard & Multi-Field Memory Recall**: Added active-topic whiteboard sentence appending and clean controls (`WhiteboardContinuationPolicy`, `WhiteboardContentParser`, `WhiteboardManager`, `WhiteboardActivity`) plus improved recall across teaching, work, contacts, preferences, routines, and past chats (`MemoryRecallHelper`, `ConversationContextTracker`, `MemoryManager`).",
   "mandatory": true
 }
