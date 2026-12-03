@@ -1,16 +1,16 @@
 {
-  "latestVersion": "2.5.0",
-  "versionCode": 25,
-  "minSupportedVersionCode": 25,
-  "hardBlockedBeforeCode": 24,
+  "latestVersion": "2.5.1",
+  "versionCode": 26,
+  "minSupportedVersionCode": 26,
+  "hardBlockedBeforeCode": 25,
   "gracePeriod": {
-    "versionCode": 24,
-    "versionName": "v24",
-    "graceExpiryUtc": "2026-12-02T10:26:32Z",
+    "versionCode": 25,
+    "versionName": "v25",
+    "graceExpiryUtc": "2026-12-03T14:28:39Z",
     "warningMessage": "Aapka previous version band hone wala hai. Kripya time rehte naya version install karein."
   },
-  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/v2.5.0/app-release.apk",
-  "sha256": "44b64b936281549b7f3dd5a1a3e2e56249e50e15046f416e7de034fc79175b18",
-  "releaseNotes": "# JARVIS v2.5.0 Release Notes\n\n### What's New in v2.5.0 (Build 25):\n- **Appearance & 3D Clay UI Engine**: Separated dedicated Appearance controls (`AppearanceActivity`) and Personal preferences (`PersonalActivity`), upgraded **Clay Navy** and **Clay Day** pure AMOLED themes, and refined all 10 themes with unified **Clay / Glass / Soft / Flat** surface styles, corners, and custom fonts (`SurfaceDrawable`).\n- **Full Theme Sync & Live Search**: Synced global headers, circular domes, Menu Bar drawer, Settings, Bottom Sheets, Chat bubbles/controls, and global Dialogs (`JarvisDialogHelper`) to every active theme & surface style; added live search in Menu Bar & Settings (`DrawerSearchHelper`).\n- **Theme-Synced Neural Core HUD Orb**: Upgraded the HUD Orb (`hud_red_orb.html`) so orb gradients, rings, and highlights adapt seamlessly to every theme palette.\n- **Voice, Scanner & Core Upgrades**: Added `DynamicVoiceTtsController` mood-based voice/gain control, `FastQrScanner` for self-contained PC pairing QR decoding, `QuranEngine` updates with unit tests, accessibility automation refinements, and removed duplicate legacy layouts/assets.",
+  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/2.5.1/app-release.apk",
+  "sha256": "35d231397e4c80dfeb71038269a11a0b7984747e20d43a3ab5c6cba78e30b172",
+  "releaseNotes": "# JARVIS v2.5.1 Release Notes\n\n### What's New in v2.5.1 (Build 26):\n- **Permanent Release Sub-Agent Crash Fix**: Replaced `Gson`/`TypeToken` reflection in `JarvisSubAgentManager.getProviders()` and `saveProviders()` with reflection-free `JsonParser`/`JsonObject` parsing and serialization (`SubAgentKey.parseProvidersJson`), automatically healing legacy obfuscated or `null`-field provider entries from older releases so **Sub-agents** never crashes on Release builds.\n- **GitHub Release Build Parity & CI Diagnostics**: Verified `isMinifyEnabled = false` / `isShrinkResources = false` parity in `app/build.gradle.kts`, added `POST_NOTIFICATIONS` permission and `PendingIntent` flag guards in `AfreenProactiveEngine`, and enabled `--stacktrace` in `.github/workflows/android-release.yml`.\n- **Afreen Two-Way Human GF Mode & Proactive Initiation**: Added natural proactive check-ins, live-silence and chat-idle follow-ups, direct notification replies (`AfreenProactiveEngine`, `AfreenProactivePolicy`, `AfreenProactiveScheduler`, `AfreenProactiveReceiver`), `MoodManager` response improvements, and `3.8 -> 3.7 -> ... -> flash-latest` fallback model alignment.\n- **Zero-Lag Listening / Speaking State Sync**: Fixed post-speech switching back to listening without delay across `ConversationStatePolicy`, `AudioPlayer`, `JarvisConversationService`, `HomeFragment`, `WhiteboardActivity`, `orb.html`, and `hud_red_orb.html`.\n- **Interactive Whiteboard & Multi-Field Memory Recall**: Added active-topic whiteboard sentence appending and clean controls (`WhiteboardContinuationPolicy`, `WhiteboardContentParser`, `WhiteboardManager`, `WhiteboardActivity`) plus improved recall across teaching, work, contacts, preferences, routines, and past chats (`MemoryRecallHelper`, `ConversationContextTracker`, `MemoryManager`).",
   "mandatory": true
 }
