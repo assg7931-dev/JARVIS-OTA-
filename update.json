@@ -1,16 +1,17 @@
 {
-  "latestVersion": "2.5.1",
-  "versionCode": 26,
-  "minSupportedVersionCode": 26,
-  "hardBlockedBeforeCode": 25,
+  "latestVersion": "2.6.0",
+  "versionCode": 27,
+  "minSupportedVersionCode": 27,
+  "hardBlockedBeforeCode": 26,
   "gracePeriod": {
-    "versionCode": 25,
-    "versionName": "v25",
-    "graceExpiryUtc": "2026-12-03T14:29:59Z",
+    "versionCode": 26,
+    "versionName": "v26",
+    "graceExpiryUtc": "2026-12-19T15:52:08Z",
     "warningMessage": "Aapka previous version band hone wala hai. Kripya time rehte naya version install karein."
   },
-  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/v2.5.1/app-release.apk",
-  "sha256": "5acf0fe9d0f50fa192c0ccfc6b8af5280b038d8a7eb8231723f9330d4789b362",
-  "releaseNotes": "# JARVIS v2.5.1 Release Notes\n\n### What's New in v2.5.1 (Build 26):\n- **Permanent Release Sub-Agent Crash Fix**: Replaced `Gson`/`TypeToken` reflection in `JarvisSubAgentManager.getProviders()` and `saveProviders()` with reflection-free `JsonParser`/`JsonObject` parsing and serialization (`SubAgentKey.parseProvidersJson`), automatically healing legacy obfuscated or `null`-field provider entries from older releases so **Sub-agents** never crashes on Release builds.\n- **GitHub Release Build Parity & CI Diagnostics**: Verified `isMinifyEnabled = false` / `isShrinkResources = false` parity in `app/build.gradle.kts`, added `POST_NOTIFICATIONS` permission and `PendingIntent` flag guards in `AfreenProactiveEngine`, and enabled `--stacktrace` in `.github/workflows/android-release.yml`.\n- **Afreen Two-Way Human GF Mode & Proactive Initiation**: Added natural proactive check-ins, live-silence and chat-idle follow-ups, direct notification replies (`AfreenProactiveEngine`, `AfreenProactivePolicy`, `AfreenProactiveScheduler`, `AfreenProactiveReceiver`), `MoodManager` response improvements, and `3.8 -> 3.7 -> ... -> flash-latest` fallback model alignment.\n- **Zero-Lag Listening / Speaking State Sync**: Fixed post-speech switching back to listening without delay across `ConversationStatePolicy`, `AudioPlayer`, `JarvisConversationService`, `HomeFragment`, `WhiteboardActivity`, `orb.html`, and `hud_red_orb.html`.\n- **Interactive Whiteboard & Multi-Field Memory Recall**: Added active-topic whiteboard sentence appending and clean controls (`WhiteboardContinuationPolicy`, `WhiteboardContentParser`, `WhiteboardManager`, `WhiteboardActivity`) plus improved recall across teaching, work, contacts, preferences, routines, and past chats (`MemoryRecallHelper`, `ConversationContextTracker`, `MemoryManager`).",
+  "downloadUrl": "https://github.com/assg7931-dev/JARVIS-OTA-/releases/download/v2.6.0/app-release.apk",
+  "sha256": "dcb40a52de45557ce2599ae69b3245abda4471769f854c32d6e14f6bbff6cb4f",
+  "apkSize": 155053840,
+  "releaseNotes": "# JARVIS v2.6.0 Release Notes\n\n### What's New in v2.6.0 (Build 27):\n- **Instant Afreen Launch Animation & Custom App Identity**: Added zero-blank-frame cold-start launch splash (`AfreenLaunchSplashController`, `AfreenLaunchCanvasView`, `afreen_launch_video.mp4`, `afreen_launch_poster.webp`, `values-v31`), full-bleed custom Crown JARVIS launcher & in-app logo, and custom Persona artwork icons (`Girlfriend`, `Jarvis`, `Silent Soul`).\n- **Home Redesign, Clay Theme Defaults & Visual Polish**: Set 3D Clay Navy (`Clay` + `Gol`) as default styling, removed duplicate white `Light` theme, upgraded `Dark` & `Sunset` palettes and icons across Home, Settings, Drawer (`GlobalDrawerMenuSheet` with smooth swipe & `v2.6.0` sync), Quick Mood/Aaj/Mausam cards, Gaane/Padhai/Journal pills, Live Screen Share permission approval cards, and interactive Live Orb & customizable Red Orb previews.\n- **Live Voice Model Policy & Unhurried Asli Emotions**: Enforced `LiveModelPolicy` so Native Audio (`MODEL_2_5_NATIVE_AUDIO`) runs exclusively in **Girlfriend Mode (Afreen) + Asli Emotions ON** on stable `v1beta` with relaxed VAD for rich, unhurried emotional prosody, while **Asli Emotions OFF**, **Jarvis**, and **Silent Soul** use `MODEL_3_8_LIVE`.\n- **30 Neural Voices, Direct Text Chat & Zero Local TTS**: Expanded to 30 neural voices (14 female, 16 male) with instant neural preview playback, removed all mobile local Android `TextToSpeech` runtime calls in favor of `GeminiVoiceSynthesizer`, enabled direct text Chat on app open isolated from Live/Mic, ensured complete silence when Live is OFF, and fixed multi-turn chat transcript deduplication & Arabic Quran recitation accuracy.\n- **Structured \"Yaadein\" Memory & Multimodal Attachments**: Added explicit structured memories (`MemoryMetadataStore`, `MemoryActivity` manage/edit/scope/mode) plus direct photo/document attachment picking (`AttachmentContentProcessor`), full visual inspection, and shared Chat <-> Live memory continuity.\n- **GitHub Release & AndroidIDE Feature Parity**: Added `noCompress` rules in `app/build.gradle.kts` and strict APK asset/signing-certificate verification in `.github/workflows/android-release.yml` so GitHub Release APKs package every video, orb, voice model, drawable, and native library identically to AndroidIDE builds.",
   "mandatory": true
 }
